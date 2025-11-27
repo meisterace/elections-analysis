@@ -249,6 +249,9 @@ The CSV is expected to include columns such as:
 - `latitude`, `longitude`
 - `code`, `name`, `EA Code`
 - Party vote columns for result maps (e.g. `NPP`, `NDC`, etc.)
+- div_one corresponds to region
+- div_two corresponds to constituency
+- div_three corresponds to electoral area
 
 The database table linked to `StationMasterItem` should have compatible columns when you use `get_div_one_data`.
 
